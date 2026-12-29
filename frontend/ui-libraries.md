@@ -54,3 +54,29 @@
   [https://haikei.app/](https://haikei.app/)
 
 - **Lightswind** [https://lightswind.com/](https://lightswind.com/)
+
+## More Modern UI Libraries & Components
+
+- **Base UI** (Accessible, unstyled React components)<br>
+  [https://base-ui.com/](https://base-ui.com/)
+
+- **React Aria Components** (Accessible, style-free React components)<br>
+  [https://react-aria.adobe.com/](https://react-aria.adobe.com/)
+
+- **Radix UI** (Accessible React primitives)<br>
+  [https://www.radix-ui.com/primitives](https://www.radix-ui.com/primitives)
+
+- **Park UI** (Components built with Ark UI and Panda CSS)<br>
+  [https://park-ui.com/](https://park-ui.com/)
+
+- **HeroUI** (Styled components for React and React Native)<br>
+  [https://heroui.com/](https://heroui.com/)
+
+- **Mantine** (React components, hooks, and utilities)<br>
+  [https://mantine.dev/](https://mantine.dev/)
+
+- **Kibo UI** (Composable components for shadcn/ui)<br>
+  [https://www.kibo-ui.com/](https://www.kibo-ui.com/)
+
+- **Motion Primitives** (Copy-paste animated React components)<br>
+  [https://motion-primitives.com/](https://motion-primitives.com/)
