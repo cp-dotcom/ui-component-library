@@ -80,3 +80,6 @@
 
 - **Motion Primitives** (Copy-paste animated React components)<br>
   [https://motion-primitives.com/](https://motion-primitives.com/)
+
+- **Headless UI** (Accessible, unstyled React and Vue components—study keyboard and focus behavior)<br>
+  [https://headlessui.com/](https://headlessui.com/)
